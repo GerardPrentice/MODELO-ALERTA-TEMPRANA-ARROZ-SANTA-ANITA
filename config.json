@@ -1,0 +1,13 @@
+{
+  "seed": 2026,
+  "variedades": ["corriente", "superior", "despuntado", "extra"],
+  "presentacion_kg": {"corriente": 49, "superior": 49, "despuntado": 49, "extra": 50},
+  "semana_inicio": "TUE",
+  "n_rezagos": 4,
+  "percentil_alza": 90,
+  "particion": {"train": 0.60, "val": 0.20, "test": 0.20},
+  "grid_C": [0.01, 0.1, 1, 10],
+  "alpha": 0.05,
+  "bootstrap": {"B": 1000, "bloque_semanas": 4},
+  "umbral_relevancia_pp": 5.0
+}
